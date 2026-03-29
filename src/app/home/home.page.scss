@@ -1,0 +1,75 @@
+#container {
+  text-align: center;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+.banner {
+  text-align: center;
+  margin-top: 48px;
+}
+
+.imagem {
+  margin-top: 16px;
+  width: 20vw;
+  max-height: 36vh;
+
+  border-radius: 100%;
+}
+
+.container {
+
+  text-align: justify;
+  width: 30%;
+  background-color: #252424;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: inset 0 0 10px black;
+  border-radius: 0 8px 8px 8px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 24px;
+  padding: 4px 16px 4px 16px;
+}
+
+h4 {
+  text-align: center;
+}
+
+:host ion-button.botao {
+  display: flex;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: end;
+  --background: var(--ion-color-grey);
+  --color: var(--ion-color-white);
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
